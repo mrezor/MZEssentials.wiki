@@ -1,4 +1,4 @@
 # Lists of all permissions :
-| Command | aliases | permission|
+| Command | aliases | permission | bypass permission |
 | --- | --- | --- |
-| /clearchat | /cc | mzessentials.clearchat.use |
+| /clearchat | /cc | mzessentials.clearchat.use | mzessentials.clearchat.bypass |
