@@ -1,0 +1,1 @@
+# [Permission :](https://github.com/mrezor/MZFurnace/wiki/Permission)
