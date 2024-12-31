@@ -2,3 +2,4 @@
 | Command | aliases | permission | bypass permission |
 | --- | --- | --- | --- |
 | /clearchat | /cc | mzessentials.clearchat.use | mzessentials.clearchat.bypass |
+| /craft || mzessentials.craft.use ||
