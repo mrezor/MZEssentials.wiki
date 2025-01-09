@@ -6,3 +6,4 @@
 | /spawn || mzessentials.spawn.use||
 | /setspawn || mzessentials.setspawn.use||
 | /day || mzessentials.day.use||
+| /night || mzessentials.night.use||
