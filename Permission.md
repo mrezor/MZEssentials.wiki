@@ -8,3 +8,5 @@
 | /day || mzessentials.day.use ||
 | /night || mzessentials.night.use ||
 | /sun || mzessentials.sun.use ||
+| /rain || mzessentials.rain.use ||
+| /thunder || mzessentials.thunder.use ||
