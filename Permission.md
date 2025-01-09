@@ -3,5 +3,6 @@
 | --- | --- | --- | --- |
 | /clearchat | /cc | mzessentials.clearchat.use | mzessentials.clearchat.bypass |
 | /craft || mzessentials.craft.use ||
-| /spawn|| mzessentials.spawn.use||
-| /setspawn|| mzessentials.setspawn.use||
+| /spawn || mzessentials.spawn.use||
+| /setspawn || mzessentials.setspawn.use||
+| /day || mzessentials.day.use||
