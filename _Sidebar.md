@@ -1,1 +1,1 @@
-# [Permission :](https://github.com/mrezor/MZEssentials/wiki/Permission)
+=
